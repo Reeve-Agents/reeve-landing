@@ -13,7 +13,7 @@ import { HeroStage } from "./HeroStage";
 const METRICS = [
   { value: RUN.builderTests, suffix: `/${RUN.builderTests}`, label: "Builder tests pass" },
   { value: RUN.specCases, suffix: `/${RUN.specCases}`, label: "Auditor checks pass" },
-  { value: RUN.mutants, suffix: `/${RUN.mutants}`, label: "planted bugs caught" },
+  { value: RUN.mutants, suffix: `/${RUN.mutants}`, label: "planted defects caught" },
   { value: RUN.seconds, suffix: " s", decimals: 1, label: "full run on CreateOS" },
 ];
 
@@ -47,13 +47,13 @@ export function Hero() {
 
       <div className="container hero__grid">
         <div className="hero__copy">
-          <p className="eyebrow">AI agents for business operations</p>
+          <p className="eyebrow">Your Operations, Run on Your Behalf.</p>
           <h1 id="hero-title">
-            Describe how your business runs. <span className="voice">Reeve's agents run it for you.</span>
+            Your company, run by AI departments. <span className="voice">You keep the big decisions.</span>
           </h1>
           <p className="lede">
-            A <b>Builder agent</b> turns your SOP into tested code and runs it. An <b>Auditor agent</b> checks every rule.
-            Nothing touches your money until <b>you approve with your fingerprint.</b>
+            Reeve is a platform for a one-person company. <b>Automate</b>: your SOP, in plain words, becomes code. <b>Verify</b>: an
+            independent Auditor proves it before money moves. <b>Control</b>: you approve with a passkey.
           </p>
           <div className="hero__ctas">
             <Magnet maxOffset={8} magnetStrength={3} padding={60} spring={{ stiffness: 170, damping: 22, mass: 1 }}>
@@ -67,7 +67,7 @@ export function Hero() {
           </div>
           <div className="hero__live">
             <p className="hero__for">
-              <span>Live on two SOPs</span>
+              <span>Two sample businesses, run on CreateOS</span>
               <a className="hero__case" href="#run">
                 <span className="hero__case-dot" aria-hidden="true" />
                 Kos Melati <span>{RUN.rooms} rooms, rent</span>
@@ -97,7 +97,10 @@ export function Hero() {
             </div>
           ))}
         </dl>
-        <p className="caption hero__source">From the Kos Melati run on CreateOS, {RUN.date}. Nothing on this page is mocked data.</p>
+        <p className="caption hero__source">
+          From the Kos Melati sample run on CreateOS, {RUN.date}. Kos Melati and Minimarket Berkah are sample businesses with
+          synthetic data. No real payments: payment rails run in test mode.
+        </p>
       </div>
     </section>
   );

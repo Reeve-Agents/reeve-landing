@@ -19,13 +19,13 @@ export function Green() {
       <div className="container green__grid">
         <div className="scene__head">
           <p className="eyebrow" data-reveal>
-            Green mode
+            Green mode · planned
           </p>
           <h2 id="green-title" data-split>
-            Greener operations, <span className="voice">proven with real data.</span>
+            Greener operations, <span className="voice">proven with measured data.</span>
           </h2>
           <p className="lede" data-reveal>
-            The same Builder and Auditor run energy and water SOPs. Only measured data counts: bills, meters and invoices.
+            Planned: the same Builder and Auditor will run energy and water SOPs. Only measured data will count: bills, meters and invoices.
           </p>
           <ul className="green__layers" data-reveal>
             {LAYERS.map((l) => (

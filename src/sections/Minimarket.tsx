@@ -104,7 +104,7 @@ export function Minimarket() {
         <div className="scene__head mm__head">
           <p className="eyebrow mm__eyebrow" data-reveal>
             <span className="mm__live" aria-hidden="true" />
-            Second live run
+            Second sample run
           </p>
           <h2 id="mm-title" data-split>
             A different business, the same agents. <span className="voice">Minimarket Berkah runs on stock and expiry.</span>
