@@ -60,7 +60,7 @@ const DEPARTMENTS: Dept[] = [
     name: "SOP builder",
     text: "Turns your SOP, written in plain words, into rule cards and code, with tests.",
     status: "live",
-    note: "Runs in a CreateOS sandbox.",
+    note: "Verified with a real model on two sample SOPs.",
     icon: "Keyboard",
     tone: "signal",
   },
