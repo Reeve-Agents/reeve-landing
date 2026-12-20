@@ -89,17 +89,24 @@ export function Proof() {
           ))}
         </div>
         <p className="caption proof__note">
-          The real ledger from 18 Oct 2026. Entry #0 is a FAIL: the Auditor caught a bug planted in the first build, and the
+          A ledger from the Kos Melati sample run, 18 Oct 2026. Entry #0 is a FAIL: the Auditor caught a bug planted in the first build, and the
           fixed build passed at #1. Each entry is hash-chained to the one before it.
         </p>
 
         <ul className="proof__layers" data-reveal>
           <li className="chip chip--signal">Hash-chained ledger</li>
           <li className="chip chip--signal">Merkle root per batch</li>
-          <li className="chip chip--trust">On-chain anchor on 0G · next</li>
-          <li className="chip chip--auditor">Auditor identity, ERC-8004 · next</li>
+          <li className="chip chip--trust">Anchor on Monad testnet · live</li>
+          <li className="chip chip--auditor">Auditor identity, ERC-8004 · planned</li>
         </ul>
-        <p className="caption">Proof only. Payments stay in rupiah.</p>
+        <p className="caption">
+          On the demo ledger of 23 Nov 2026, 119 receipts are anchored on the Monad testnet: 118 public decisions and 1 audit
+          receipt (
+          <a href="https://testnet.monadexplorer.com/tx/0x8cdb18d944342a1d73ae12fbdf962912406946a5e3734e301f131d627ce5bd17">
+            transaction
+          </a>
+          ). Real payments so far: 0, as payment rails run in test mode. The anchor is proof only. Payments stay in rupiah.
+        </p>
       </div>
     </section>
   );

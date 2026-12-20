@@ -3,8 +3,9 @@ import { SIGN_IN_URL, START_URL } from "../lib/app";
 import "./Nav.css";
 
 const LINKS = [
+  { href: "#company", label: "Company" },
   { href: "#how", label: "How it works" },
-  { href: "#run", label: "Live run" },
+  { href: "#run", label: "Sample run" },
   { href: "#mobile", label: "Mobile" },
   { href: "#trust", label: "Trust" },
   { href: "#proof", label: "Proof" },

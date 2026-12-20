@@ -9,6 +9,7 @@ import { Minimarket } from "./sections/Minimarket";
 import { MobileApp } from "./sections/MobileApp";
 import { Models } from "./sections/Models";
 import { Nav } from "./sections/Nav";
+import { Company, Pillars } from "./sections/Company";
 import { Problem } from "./sections/Problem";
 import { Proof } from "./sections/Proof";
 import { Roles } from "./sections/Roles";
@@ -63,6 +64,8 @@ export function App() {
         <div id="smooth-content" ref={content}>
           <main id="main">
             <Hero />
+            <Company />
+            <Pillars />
             <Problem />
             <Insight />
             <Roles />

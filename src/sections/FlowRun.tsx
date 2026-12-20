@@ -156,7 +156,7 @@ export function FlowRun() {
       <div className="container">
         <div className="scene__head flowrun__head">
           <p className="eyebrow" data-reveal>
-            Live run
+            Sample run
           </p>
           <h2 id="run-title" data-split>
             Plug in the tools you already use. <span className="voice">Reeve runs your rules between them.</span>
@@ -248,8 +248,8 @@ export function FlowRun() {
           <span className="flow-now__text">{ev.text}</span>
         </div>
         <p className="caption flowrun__caption">
-          Days from the Kos Melati test month; checks from the real CreateOS run on {RUN.date}. Connectors go through Composio and
-          the payment rails (Xendit, Midtrans, Stripe).
+          Days from the Kos Melati test month; checks from the real CreateOS run on {RUN.date}. Connectors go through Composio. Payments
+          use rupiah rails (Xendit, in test mode); no real payment was made.
         </p>
       </div>
     </section>
